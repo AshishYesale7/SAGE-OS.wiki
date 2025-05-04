@@ -1,0 +1,1 @@
+[Research Paper - Self-Adaptive Generative Environment (SAGE-OS)- An AI-Driven OS .pdf](https://github.com/user-attachments/files/20028474/Research.Paper.-.Self-Adaptive.Generative.Environment.SAGE-OS.-.An.AI-Driven.OS.pdf)

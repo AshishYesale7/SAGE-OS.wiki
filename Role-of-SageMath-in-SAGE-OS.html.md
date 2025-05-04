@@ -1,6 +1,8 @@
 # SageMath Integration in SAGE OS
 
-SageMath ([https://www.sagemath.org](https://www.sagemath.org)) can play a powerful role in your **SAGE OS** project, especially given its emphasis on AI, cryptography, and system evolution. Here's how:
+SageMath ([https://www.sagemath.org](https://www.sagemath.org)) can play a powerful role in your **SAGE OS** project, especially given its emphasis on AI, cryptography, and system evolution. Here's how: 
+
+mathematical capabilities are powerful but better suited to higher-level applications than core OS development. However, it could become relevant later if you expand into scientific computing or encounter specific AI challenges requiring advanced math.
 
 ---
 

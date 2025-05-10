@@ -1,1 +1,1 @@
-https://chatgpt.com/share/68162685-3304-800a-b96c-006b4dc539b0
+# resources
